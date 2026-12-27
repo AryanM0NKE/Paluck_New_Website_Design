@@ -1,0 +1,7 @@
+node_modules/
+media/
+site/
+server/outbox/
+aws/.build/
+build/assets.json
+package-lock.json

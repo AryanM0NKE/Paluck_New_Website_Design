@@ -1,0 +1,10 @@
+node_modules/
+server/.env
+server/outbox/
+aws/.build/
+
+# AWS demo deployment files
+/aws/
+
+# AWS demo deployment
+/aws/

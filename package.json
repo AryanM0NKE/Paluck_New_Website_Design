@@ -1,0 +1,25 @@
+{
+  "name": "paluck-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paluck Technologies website: static site (site/), its generator (build/), the form backend (server/), and its AWS deployment (aws/).",
+  "scripts": {
+    "build": "node build/build.js",
+    "images": "node build/images.js",
+    "start": "node server/server.js",
+    "format": "prettier --write \"build/**/*.{js,css}\" \"server/**/*.js\" \"*.{json,md}\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "nodemailer": "^11.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.9.10",
+    "sharp": "^0.35.5",
+    "yazl": "^3.3.1"
+  }
+}

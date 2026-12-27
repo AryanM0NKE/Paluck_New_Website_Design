@@ -1,0 +1,1618 @@
+{
+ "brand/logo.png": {
+  "source": "866ae6aee33c436112cb1c4abbcf7ce6f75ed0c5|240,480|80|80",
+  "width": 480,
+  "height": 182,
+  "srcset": [
+   [
+    240,
+    "assets/brand/logo-240.ce7249e4.webp"
+   ],
+   [
+    480,
+    "assets/brand/logo-480.cf683ece.webp"
+   ]
+  ]
+ },
+ "fonts/inter-latin-400-700.woff2": {
+  "src": "assets/fonts/inter-latin-400-700.308cf072.woff2",
+  "bytes": 36052
+ },
+ "fonts/inter-rupee-400-700.woff2": {
+  "src": "assets/fonts/inter-rupee-400-700.9698ac00.woff2",
+  "bytes": 1136
+ },
+ "logos/acc.png": {
+  "source": "f73adcf20da6a68b610805c135c3ac593e920d16|320|88|90",
+  "width": 300,
+  "height": 168,
+  "srcset": [
+   [
+    300,
+    "assets/logos/acc-300.6f33ace3.webp"
+   ]
+  ]
+ },
+ "logos/adani.png": {
+  "source": "a8415d871479f556b7e81780fd494d27fdc8f860|320|88|90",
+  "width": 324,
+  "height": 116,
+  "srcset": [
+   [
+    320,
+    "assets/logos/adani-320.5ee28ce5.webp"
+   ]
+  ]
+ },
+ "logos/allcargo.png": {
+  "source": "a75683a046fc8a3540c543c79a2b2abc752084c8|320|88|90",
+  "width": 97,
+  "height": 46,
+  "srcset": [
+   [
+    97,
+    "assets/logos/allcargo-97.4d834ad8.webp"
+   ]
+  ]
+ },
+ "logos/ashok-leyland.png": {
+  "source": "35254b85ba070b8189f3d63a93812acc200b42c9|320|88|90",
+  "width": 169,
+  "height": 41,
+  "srcset": [
+   [
+    169,
+    "assets/logos/ashok-leyland-169.260e0d4a.webp"
+   ]
+  ]
+ },
+ "logos/bosch.png": {
+  "source": "1dc89740c88c281f5b7ab16c32e7c63b397c4569|320|88|90",
+  "width": 499,
+  "height": 118,
+  "srcset": [
+   [
+    320,
+    "assets/logos/bosch-320.35bb5526.webp"
+   ]
+  ]
+ },
+ "logos/bsnl.png": {
+  "source": "abe141ef23a95619e131bfc4010606f74faeb49c|320|88|90",
+  "width": 201,
+  "height": 139,
+  "srcset": [
+   [
+    201,
+    "assets/logos/bsnl-201.2776156f.webp"
+   ]
+  ]
+ },
+ "logos/ericsson.png": {
+  "source": "910a855ed53102842dc18b198ac428592c09f4d8|320|88|90",
+  "width": 240,
+  "height": 88,
+  "srcset": [
+   [
+    240,
+    "assets/logos/ericsson-240.e47513a2.webp"
+   ]
+  ]
+ },
+ "logos/huawei.png": {
+  "source": "a534eb5e2bc422cc62945164a80445a4efcdc992|320|88|90",
+  "width": 225,
+  "height": 197,
+  "srcset": [
+   [
+    225,
+    "assets/logos/huawei-225.0fd231fd.webp"
+   ]
+  ]
+ },
+ "logos/idea.png": {
+  "source": "3c6e86b74b81fd72f61b4c0130928122f7d00c14|320|88|90",
+  "width": 223,
+  "height": 137,
+  "srcset": [
+   [
+    223,
+    "assets/logos/idea-223.9f91b1f8.webp"
+   ]
+  ]
+ },
+ "logos/jio.png": {
+  "source": "84a3c0013c74d939c2d07b055711154049349ceb|320|88|90",
+  "width": 214,
+  "height": 214,
+  "srcset": [
+   [
+    214,
+    "assets/logos/jio-214.116049f6.webp"
+   ]
+  ]
+ },
+ "logos/kirloskar.png": {
+  "source": "d988af543e31166ab5358364dee7fd0616deac59|320|88|90",
+  "width": 192,
+  "height": 74,
+  "srcset": [
+   [
+    192,
+    "assets/logos/kirloskar-192.71f281ee.webp"
+   ]
+  ]
+ },
+ "logos/larsen-toubro.png": {
+  "source": "492c067ad560fafe865b252bc6409f698a3946de|320|88|90",
+  "width": 545,
+  "height": 214,
+  "srcset": [
+   [
+    320,
+    "assets/logos/larsen-toubro-320.a20f20a8.webp"
+   ]
+  ]
+ },
+ "logos/meil.png": {
+  "source": "c6fa852bf4893fce710b2b250379b0eaddd8ed93|320|88|90",
+  "width": 500,
+  "height": 346,
+  "srcset": [
+   [
+    320,
+    "assets/logos/meil-320.f541f1e3.webp"
+   ]
+  ]
+ },
+ "logos/nokia-siemens.png": {
+  "source": "e14ad3fb233007f7b7a0d2259e7cadce877c6136|320|88|90",
+  "width": 238,
+  "height": 105,
+  "srcset": [
+   [
+    238,
+    "assets/logos/nokia-siemens-238.d09c5558.webp"
+   ]
+  ]
+ },
+ "logos/nuvoco.png": {
+  "source": "3a1fe12807dea186d3b5f18e9eaf4b8798cadf9e|320|88|90",
+  "width": 168,
+  "height": 112,
+  "srcset": [
+   [
+    168,
+    "assets/logos/nuvoco-168.535f8988.webp"
+   ]
+  ]
+ },
+ "logos/prism-johnson.png": {
+  "source": "b236163543fcf583001a46eb1b366fc87ead9c7b|320|88|90",
+  "width": 306,
+  "height": 26,
+  "srcset": [
+   [
+    306,
+    "assets/logos/prism-johnson-306.dd2fc115.webp"
+   ]
+  ]
+ },
+ "logos/reliance-retail.png": {
+  "source": "9d175101b1a0d7bd8e7c465245ab2625cd35a822|320|88|90",
+  "width": 182,
+  "height": 92,
+  "srcset": [
+   [
+    182,
+    "assets/logos/reliance-retail-182.94df3a96.webp"
+   ]
+  ]
+ },
+ "logos/rmc.png": {
+  "source": "0697a6f1f4a4e65154b262864e265f2ad05534c2|320|88|90",
+  "width": 281,
+  "height": 190,
+  "srcset": [
+   [
+    281,
+    "assets/logos/rmc-281.2cec03c1.webp"
+   ]
+  ]
+ },
+ "logos/samsung.png": {
+  "source": "43a6e3c2fd6f2d81b9ad80459935bddca358779d|320|88|90",
+  "width": 295,
+  "height": 90,
+  "srcset": [
+   [
+    295,
+    "assets/logos/samsung-295.eae543ab.webp"
+   ]
+  ]
+ },
+ "logos/shivalaya.png": {
+  "source": "4b6bec09cd26407c7363607ea0e341fbda531d76|320|88|90",
+  "width": 149,
+  "height": 91,
+  "srcset": [
+   [
+    149,
+    "assets/logos/shivalaya-149.878da026.webp"
+   ]
+  ]
+ },
+ "logos/signature-global.png": {
+  "source": "d95df493a7fdc7773b3dfd5e411c8a35f978d7fc|320|88|90",
+  "width": 212,
+  "height": 67,
+  "srcset": [
+   [
+    212,
+    "assets/logos/signature-global-212.9ba20baa.webp"
+   ]
+  ]
+ },
+ "logos/sobha.png": {
+  "source": "e600c065698cddb637fc25919c1433d33445c09d|320|88|90",
+  "width": 807,
+  "height": 351,
+  "srcset": [
+   [
+    320,
+    "assets/logos/sobha-320.c2a45fe7.webp"
+   ]
+  ]
+ },
+ "logos/suzuki.png": {
+  "source": "78b79771c658d9ea9b90499ab5d30d7c991e98b7|320|88|90",
+  "width": 261,
+  "height": 181,
+  "srcset": [
+   [
+    261,
+    "assets/logos/suzuki-261.5187c8b0.webp"
+   ]
+  ]
+ },
+ "logos/tata-projects.png": {
+  "source": "07c38282b3f633d742ee9ce55bf0af75e55274c4|320|88|90",
+  "width": 163,
+  "height": 82,
+  "srcset": [
+   [
+    163,
+    "assets/logos/tata-projects-163.5e39ed47.webp"
+   ]
+  ]
+ },
+ "logos/tel-turbo.png": {
+  "source": "a6f3bd82ce2f78cecad93aa9e0820f83dca001df|320|88|90",
+  "width": 221,
+  "height": 49,
+  "srcset": [
+   [
+    221,
+    "assets/logos/tel-turbo-221.78e99133.webp"
+   ]
+  ]
+ },
+ "logos/ultratech.png": {
+  "source": "31a061d8003b6aa8ba1fcbf74e6e43c75389e7b3|320|88|90",
+  "width": 300,
+  "height": 168,
+  "srcset": [
+   [
+    300,
+    "assets/logos/ultratech-300.d1848dba.webp"
+   ]
+  ]
+ },
+ "logos/vi.png": {
+  "source": "b69a3fe54f314aa9ee6cfbc249c0040defedd1b8|320|88|90",
+  "width": 158,
+  "height": 156,
+  "srcset": [
+   [
+    158,
+    "assets/logos/vi-158.2cdb6ca0.webp"
+   ]
+  ]
+ },
+ "logos/whirlpool.png": {
+  "source": "417793c6441f80e6958c294291053578fc1792c4|320|88|90",
+  "width": 411,
+  "height": 116,
+  "srcset": [
+   [
+    320,
+    "assets/logos/whirlpool-320.6b023015.webp"
+   ]
+  ]
+ },
+ "logos/xp-india.png": {
+  "source": "6952d36aeee9551451e78208c18d7d2f0a46efae|320|88|90",
+  "width": 138,
+  "height": 89,
+  "srcset": [
+   [
+    138,
+    "assets/logos/xp-india-138.840eb921.webp"
+   ]
+  ]
+ },
+ "logos/zte.png": {
+  "source": "e7f48c0942ac77b282f13c9ce37b612ee750cd92|320|88|90",
+  "width": 238,
+  "height": 159,
+  "srcset": [
+   [
+    238,
+    "assets/logos/zte-238.992e26d5.webp"
+   ]
+  ]
+ },
+ "photos/ashok-leyland-dharuhera.jpg": {
+  "source": "9e6c9035d2de4ee0a316e3d7887ef4e191a6bab1|480,800,1200,1600|72|90",
+  "width": 986,
+  "height": 618,
+  "srcset": [
+   [
+    480,
+    "assets/photos/ashok-leyland-dharuhera-480.696dea69.webp"
+   ],
+   [
+    800,
+    "assets/photos/ashok-leyland-dharuhera-800.a2fad20f.webp"
+   ],
+   [
+    986,
+    "assets/photos/ashok-leyland-dharuhera-986.4d6b5625.webp"
+   ]
+  ]
+ },
+ "photos/ashok-leyland-yard.jpg": {
+  "source": "3bc8894ee1793ed3b32ab3ca50fe976c06364c32|480,800,1200,1600|72|90",
+  "width": 960,
+  "height": 540,
+  "srcset": [
+   [
+    480,
+    "assets/photos/ashok-leyland-yard-480.1ec887b6.webp"
+   ],
+   [
+    800,
+    "assets/photos/ashok-leyland-yard-800.173f2dee.webp"
+   ],
+   [
+    960,
+    "assets/photos/ashok-leyland-yard-960.7d476002.webp"
+   ]
+  ]
+ },
+ "photos/award-huawei.jpg": {
+  "source": "c87dafbab9f58e0daaf7276f243c1d2e92eaa18d|480,800,1200,1600|72|90",
+  "width": 600,
+  "height": 600,
+  "srcset": [
+   [
+    480,
+    "assets/photos/award-huawei-480.774c3358.webp"
+   ],
+   [
+    600,
+    "assets/photos/award-huawei-600.84b9686f.webp"
+   ]
+  ]
+ },
+ "photos/award-zte-certificate.jpg": {
+  "source": "282aea14450ba33521df18232355a2313acc185a|480,800,1200,1600|72|90",
+  "width": 1600,
+  "height": 846,
+  "srcset": [
+   [
+    480,
+    "assets/photos/award-zte-certificate-480.c4e4077e.webp"
+   ],
+   [
+    800,
+    "assets/photos/award-zte-certificate-800.1b19698d.webp"
+   ],
+   [
+    1200,
+    "assets/photos/award-zte-certificate-1200.16b6282f.webp"
+   ],
+   [
+    1600,
+    "assets/photos/award-zte-certificate-1600.e71c477b.webp"
+   ]
+  ]
+ },
+ "photos/award-zte-trophy.jpg": {
+  "source": "4b88a58646cb2dec3dd65b6fff1ba295c2ed0d04|480,800,1200,1600|72|90",
+  "width": 821,
+  "height": 1253,
+  "srcset": [
+   [
+    480,
+    "assets/photos/award-zte-trophy-480.d1522499.webp"
+   ],
+   [
+    800,
+    "assets/photos/award-zte-trophy-800.862e68b8.webp"
+   ],
+   [
+    821,
+    "assets/photos/award-zte-trophy-821.325ec71a.webp"
+   ]
+  ]
+ },
+ "photos/bosch-bilaspur.jpg": {
+  "source": "84a28842527f0d7f6183d18237cdfbf8a9ff49d3|480,800,1200,1600|72|90",
+  "width": 937,
+  "height": 952,
+  "srcset": [
+   [
+    480,
+    "assets/photos/bosch-bilaspur-480.be8109b5.webp"
+   ],
+   [
+    800,
+    "assets/photos/bosch-bilaspur-800.1756fbd0.webp"
+   ],
+   [
+    937,
+    "assets/photos/bosch-bilaspur-937.f4b7a656.webp"
+   ]
+  ]
+ },
+ "photos/bosch-service.jpg": {
+  "source": "f4fbb9376be0e0f51f83e1f06c4f2a9307eac43e|480,800,1200,1600|72|90",
+  "width": 1400,
+  "height": 1050,
+  "srcset": [
+   [
+    480,
+    "assets/photos/bosch-service-480.fac1109b.webp"
+   ],
+   [
+    800,
+    "assets/photos/bosch-service-800.07585df6.webp"
+   ],
+   [
+    1200,
+    "assets/photos/bosch-service-1200.6828180e.webp"
+   ],
+   [
+    1400,
+    "assets/photos/bosch-service-1400.8bb75c55.webp"
+   ]
+  ]
+ },
+ "photos/corporate-office-jmd.webp": {
+  "source": "b572c6c718a849b810b8c4dc88772c052c36f811|480,800,1200,1600|72|90",
+  "width": 680,
+  "height": 510,
+  "srcset": [
+   [
+    480,
+    "assets/photos/corporate-office-jmd-480.c80148b8.webp"
+   ],
+   [
+    680,
+    "assets/photos/corporate-office-jmd-680.6e0a98e8.webp"
+   ]
+  ]
+ },
+ "photos/corporate-office-team.jpg": {
+  "source": "33034bd63a06e1927052d3a295e553103aa4f644|480,800,1200,1600|72|90",
+  "width": 1400,
+  "height": 1050,
+  "srcset": [
+   [
+    480,
+    "assets/photos/corporate-office-team-480.95eee632.webp"
+   ],
+   [
+    800,
+    "assets/photos/corporate-office-team-800.e64440ab.webp"
+   ],
+   [
+    1200,
+    "assets/photos/corporate-office-team-1200.9c264544.webp"
+   ],
+   [
+    1400,
+    "assets/photos/corporate-office-team-1400.22563118.webp"
+   ]
+  ]
+ },
+ "photos/corporate-office.jpg": {
+  "source": "6611ad5e13207542af08d2e98fac822453cd4f64|480,800,1200,1600|72|90",
+  "width": 1080,
+  "height": 720,
+  "srcset": [
+   [
+    480,
+    "assets/photos/corporate-office-480.33d1e733.webp"
+   ],
+   [
+    800,
+    "assets/photos/corporate-office-800.828a5f56.webp"
+   ],
+   [
+    1080,
+    "assets/photos/corporate-office-1080.25cd468f.webp"
+   ]
+  ]
+ },
+ "photos/corporate-workspace.jpg": {
+  "source": "6e90bee8bcd8c94401ebd9aaf018e4f4f98cb14f|480,800,1200,1600|72|90",
+  "width": 1240,
+  "height": 881,
+  "srcset": [
+   [
+    480,
+    "assets/photos/corporate-workspace-480.8338d0fd.webp"
+   ],
+   [
+    800,
+    "assets/photos/corporate-workspace-800.38ffda69.webp"
+   ],
+   [
+    1200,
+    "assets/photos/corporate-workspace-1200.1e46cb7b.webp"
+   ],
+   [
+    1240,
+    "assets/photos/corporate-workspace-1240.4366c48f.webp"
+   ]
+  ]
+ },
+ "photos/ghaziabad-office.jpg": {
+  "source": "9f2ba04c47cbfb60c26e80f61d5d1eccd5235f1b|480,800,1200,1600|72|90",
+  "width": 654,
+  "height": 736,
+  "srcset": [
+   [
+    480,
+    "assets/photos/ghaziabad-office-480.8e38ab98.webp"
+   ],
+   [
+    654,
+    "assets/photos/ghaziabad-office-654.d9607f38.webp"
+   ]
+  ]
+ },
+ "photos/gurugram-branch.jpg": {
+  "source": "22cf1bf2f4f20c7512a9f6e17b9691ac1c3bb3c2|480,800,1200,1600|72|90",
+  "width": 876,
+  "height": 1214,
+  "srcset": [
+   [
+    480,
+    "assets/photos/gurugram-branch-480.836367d2.webp"
+   ],
+   [
+    800,
+    "assets/photos/gurugram-branch-800.60d1fe79.webp"
+   ],
+   [
+    876,
+    "assets/photos/gurugram-branch-876.cdf3fa4c.webp"
+   ]
+  ]
+ },
+ "photos/hero-bse-ceremony.jpg": {
+  "source": "cdfed0850767836f2024e0d4de8752fe020da8f1|480,800,1200,1600|72|90",
+  "width": 832,
+  "height": 464,
+  "srcset": [
+   [
+    480,
+    "assets/photos/hero-bse-ceremony-480.7a7e7ea5.webp"
+   ],
+   [
+    800,
+    "assets/photos/hero-bse-ceremony-800.7348c1ea.webp"
+   ],
+   [
+    832,
+    "assets/photos/hero-bse-ceremony-832.8dc02517.webp"
+   ]
+  ]
+ },
+ "photos/hero-bse-stage.jpg": {
+  "source": "41c9744c8f9e60acc8f082ee8fda2665db83bfee|480,800,1200,1600|72|90",
+  "width": 832,
+  "height": 464,
+  "srcset": [
+   [
+    480,
+    "assets/photos/hero-bse-stage-480.bf22b5da.webp"
+   ],
+   [
+    800,
+    "assets/photos/hero-bse-stage-800.e323573f.webp"
+   ],
+   [
+    832,
+    "assets/photos/hero-bse-stage-832.d98d8cb1.webp"
+   ]
+  ]
+ },
+ "photos/hero-power.jpg": {
+  "source": "5990d0d0a9094497d6ab6db3511f4d8b7a9dc445|480,800,1200,1600|72|90",
+  "width": 1600,
+  "height": 1063,
+  "srcset": [
+   [
+    480,
+    "assets/photos/hero-power-480.a1454e42.webp"
+   ],
+   [
+    800,
+    "assets/photos/hero-power-800.db6f0c8e.webp"
+   ],
+   [
+    1200,
+    "assets/photos/hero-power-1200.f1309c16.webp"
+   ],
+   [
+    1600,
+    "assets/photos/hero-power-1600.c77cee25.webp"
+   ]
+  ]
+ },
+ "photos/hero-rental.jpg": {
+  "source": "767cb6d4ca238cece11d66e85035081059b34bb4|480,800,1200,1600|72|90",
+  "width": 1280,
+  "height": 853,
+  "srcset": [
+   [
+    480,
+    "assets/photos/hero-rental-480.65815e83.webp"
+   ],
+   [
+    800,
+    "assets/photos/hero-rental-800.91f974d1.webp"
+   ],
+   [
+    1200,
+    "assets/photos/hero-rental-1200.e31cfd6f.webp"
+   ],
+   [
+    1280,
+    "assets/photos/hero-rental-1280.68e46c95.webp"
+   ]
+  ]
+ },
+ "photos/hero-solar.jpg": {
+  "source": "796d4ef1c31b86dbe4faad55051ef53c594736bf|480,800,1200,1600|72|90",
+  "width": 1920,
+  "height": 1278,
+  "srcset": [
+   [
+    480,
+    "assets/photos/hero-solar-480.598c4825.webp"
+   ],
+   [
+    800,
+    "assets/photos/hero-solar-800.0a5ae93c.webp"
+   ],
+   [
+    1200,
+    "assets/photos/hero-solar-1200.55d5f853.webp"
+   ],
+   [
+    1600,
+    "assets/photos/hero-solar-1600.898048f4.webp"
+   ]
+  ]
+ },
+ "photos/hero-telecom.jpg": {
+  "source": "66071f03ed80ece737d3706533670ebb1fb8de1d|480,800,1200,1600|72|90",
+  "width": 1920,
+  "height": 1080,
+  "srcset": [
+   [
+    480,
+    "assets/photos/hero-telecom-480.b93431c4.webp"
+   ],
+   [
+    800,
+    "assets/photos/hero-telecom-800.5e226d66.webp"
+   ],
+   [
+    1200,
+    "assets/photos/hero-telecom-1200.70b218eb.webp"
+   ],
+   [
+    1600,
+    "assets/photos/hero-telecom-1600.a6db5db0.webp"
+   ]
+  ]
+ },
+ "photos/kirloskar-faridabad.jpg": {
+  "source": "e26390acf9ba3d94599028bf70dc106726df636d|480,800,1200,1600|72|90",
+  "width": 1177,
+  "height": 810,
+  "srcset": [
+   [
+    480,
+    "assets/photos/kirloskar-faridabad-480.57d87e56.webp"
+   ],
+   [
+    800,
+    "assets/photos/kirloskar-faridabad-800.91721705.webp"
+   ],
+   [
+    1177,
+    "assets/photos/kirloskar-faridabad-1177.5bc000e9.webp"
+   ]
+  ]
+ },
+ "photos/kirloskar-genset.jpg": {
+  "source": "295f203037662dd45b7410ba08367a74a3b50c69|480,800,1200,1600|72|90",
+  "width": 1600,
+  "height": 1073,
+  "srcset": [
+   [
+    480,
+    "assets/photos/kirloskar-genset-480.682c5b03.webp"
+   ],
+   [
+    800,
+    "assets/photos/kirloskar-genset-800.d83e3d21.webp"
+   ],
+   [
+    1200,
+    "assets/photos/kirloskar-genset-1200.d99a4de0.webp"
+   ],
+   [
+    1600,
+    "assets/photos/kirloskar-genset-1600.b4e4591a.webp"
+   ]
+  ]
+ },
+ "photos/kirloskar-ghaziabad.jpg": {
+  "source": "351ddd7fbc280f732b609203df89a42644d136e0|480,800,1200,1600|72|90",
+  "width": 1400,
+  "height": 788,
+  "srcset": [
+   [
+    480,
+    "assets/photos/kirloskar-ghaziabad-480.f7ce88d5.webp"
+   ],
+   [
+    800,
+    "assets/photos/kirloskar-ghaziabad-800.17efb42a.webp"
+   ],
+   [
+    1200,
+    "assets/photos/kirloskar-ghaziabad-1200.e187f3ac.webp"
+   ],
+   [
+    1400,
+    "assets/photos/kirloskar-ghaziabad-1400.b152fe4a.webp"
+   ]
+  ]
+ },
+ "photos/kirloskar-gurugram.jpg": {
+  "source": "ca9ee3adf3629e58d2bea8d39a844525aa141cc0|480,800,1200,1600|72|90",
+  "width": 1400,
+  "height": 647,
+  "srcset": [
+   [
+    480,
+    "assets/photos/kirloskar-gurugram-480.4cb2506d.webp"
+   ],
+   [
+    800,
+    "assets/photos/kirloskar-gurugram-800.d8f39167.webp"
+   ],
+   [
+    1200,
+    "assets/photos/kirloskar-gurugram-1200.5570840e.webp"
+   ],
+   [
+    1400,
+    "assets/photos/kirloskar-gurugram-1400.d10f61fc.webp"
+   ]
+  ]
+ },
+ "photos/kirloskar-igreen.jpg": {
+  "source": "7f8e26dd5ffdabdae74e3113f79efa8e30cbbb3b|480,800,1200,1600|72|90",
+  "width": 1200,
+  "height": 960,
+  "srcset": [
+   [
+    480,
+    "assets/photos/kirloskar-igreen-480.80a84d6b.webp"
+   ],
+   [
+    800,
+    "assets/photos/kirloskar-igreen-800.d827b379.webp"
+   ],
+   [
+    1200,
+    "assets/photos/kirloskar-igreen-1200.3c786e59.webp"
+   ]
+  ]
+ },
+ "photos/koel-care.jpg": {
+  "source": "b84cc9e3cbe1d0c45c3e50fcbe0abd8b662aea6e|480,800,1200,1600|72|90",
+  "width": 1400,
+  "height": 930,
+  "srcset": [
+   [
+    480,
+    "assets/photos/koel-care-480.88280c71.webp"
+   ],
+   [
+    800,
+    "assets/photos/koel-care-800.d83a96eb.webp"
+   ],
+   [
+    1200,
+    "assets/photos/koel-care-1200.3181d392.webp"
+   ],
+   [
+    1400,
+    "assets/photos/koel-care-1400.128e66ba.webp"
+   ]
+  ]
+ },
+ "photos/logistics-fleet.jpg": {
+  "source": "bc0a6d1d0ad10f7dcac2ce29e58fbd556a01b574|480,800,1200,1600|72|90",
+  "width": 1024,
+  "height": 337,
+  "srcset": [
+   [
+    480,
+    "assets/photos/logistics-fleet-480.cc7daca4.webp"
+   ],
+   [
+    800,
+    "assets/photos/logistics-fleet-800.7a3c2547.webp"
+   ],
+   [
+    1024,
+    "assets/photos/logistics-fleet-1024.1cee8ca3.webp"
+   ]
+  ]
+ },
+ "photos/map-jmd.jpg": {
+  "source": "b47e693235d10b35302a2ebb4ba991ba35cb872c|480,800,1200,1600|72|90",
+  "width": 1120,
+  "height": 700,
+  "srcset": [
+   [
+    480,
+    "assets/photos/map-jmd-480.3c94e487.webp"
+   ],
+   [
+    800,
+    "assets/photos/map-jmd-800.d91af262.webp"
+   ],
+   [
+    1120,
+    "assets/photos/map-jmd-1120.559c7209.webp"
+   ]
+  ]
+ },
+ "photos/paluck-suzuki.jpg": {
+  "source": "e9ba336bd721881c83c2341fda57ed95efad7a6d|480,800,1200,1600|72|90",
+  "width": 1400,
+  "height": 1050,
+  "srcset": [
+   [
+    480,
+    "assets/photos/paluck-suzuki-480.852b2595.webp"
+   ],
+   [
+    800,
+    "assets/photos/paluck-suzuki-800.1cd87414.webp"
+   ],
+   [
+    1200,
+    "assets/photos/paluck-suzuki-1200.bc317f5c.webp"
+   ],
+   [
+    1400,
+    "assets/photos/paluck-suzuki-1400.368c4d4f.webp"
+   ]
+  ]
+ },
+ "photos/paluck-truck.jpg": {
+  "source": "f52eca1a2c046cf664a397076c4f229088bac01a|480,800,1200,1600|72|90",
+  "width": 1280,
+  "height": 720,
+  "srcset": [
+   [
+    480,
+    "assets/photos/paluck-truck-480.038788c2.webp"
+   ],
+   [
+    800,
+    "assets/photos/paluck-truck-800.efcd52b7.webp"
+   ],
+   [
+    1200,
+    "assets/photos/paluck-truck-1200.61fcacdc.webp"
+   ],
+   [
+    1280,
+    "assets/photos/paluck-truck-1280.aa0cc9b5.webp"
+   ]
+  ]
+ },
+ "photos/progrow-lamp-lighting.jpg": {
+  "source": "b6d144f2f93db41c09963bce71e89f94c66c131b|480,800,1200,1600|72|90",
+  "width": 1024,
+  "height": 683,
+  "srcset": [
+   [
+    480,
+    "assets/photos/progrow-lamp-lighting-480.f4f842ac.webp"
+   ],
+   [
+    800,
+    "assets/photos/progrow-lamp-lighting-800.4329be11.webp"
+   ],
+   [
+    1024,
+    "assets/photos/progrow-lamp-lighting-1024.7d0aa0cb.webp"
+   ]
+  ]
+ },
+ "photos/progrow-leadership.jpg": {
+  "source": "d5550b16e815fd9b0e653502f4f2637906608618|480,800,1200,1600|72|90",
+  "width": 1024,
+  "height": 683,
+  "srcset": [
+   [
+    480,
+    "assets/photos/progrow-leadership-480.22d5b7c0.webp"
+   ],
+   [
+    800,
+    "assets/photos/progrow-leadership-800.971a7a63.webp"
+   ],
+   [
+    1024,
+    "assets/photos/progrow-leadership-1024.d90e9003.webp"
+   ]
+  ]
+ },
+ "photos/progrow-speaker.jpg": {
+  "source": "bff3ad060cbaf3c000f2daaacfb125c2d076f263|480,800,1200,1600|72|90",
+  "width": 683,
+  "height": 1024,
+  "srcset": [
+   [
+    480,
+    "assets/photos/progrow-speaker-480.0f6006af.webp"
+   ],
+   [
+    683,
+    "assets/photos/progrow-speaker-683.489a30cf.webp"
+   ]
+  ]
+ },
+ "photos/registered-office.jpg": {
+  "source": "20cdfe15ac1d44c8737b5f547efb5dff67062e7f|480,800,1200,1600|72|90",
+  "width": 694,
+  "height": 709,
+  "srcset": [
+   [
+    480,
+    "assets/photos/registered-office-480.daca6842.webp"
+   ],
+   [
+    694,
+    "assets/photos/registered-office-694.fc35b410.webp"
+   ]
+  ]
+ },
+ "photos/rmc-fleet.jpg": {
+  "source": "7ce3fb4605f1e6cdaa0af9ab3d3b3aa54a25c2c7|480,800,1200,1600|72|90",
+  "width": 1243,
+  "height": 529,
+  "srcset": [
+   [
+    480,
+    "assets/photos/rmc-fleet-480.b0ba2bf6.webp"
+   ],
+   [
+    800,
+    "assets/photos/rmc-fleet-800.511b5da2.webp"
+   ],
+   [
+    1200,
+    "assets/photos/rmc-fleet-1200.8f3beec3.webp"
+   ],
+   [
+    1243,
+    "assets/photos/rmc-fleet-1243.2883ee67.webp"
+   ]
+  ]
+ },
+ "photos/suzuki-gurugram.jpg": {
+  "source": "b30679f7dc58af91bcb7586479e2325512b4ae55|480,800,1200,1600|72|90",
+  "width": 399,
+  "height": 299,
+  "srcset": [
+   [
+    399,
+    "assets/photos/suzuki-gurugram-399.b9182982.webp"
+   ]
+  ]
+ },
+ "photos/suzuki-showroom.webp": {
+  "source": "7640560cc2f6bfd08a2c3c18989986e43eff8e83|480,800,1200,1600|72|90",
+  "width": 287,
+  "height": 510,
+  "srcset": [
+   [
+    287,
+    "assets/photos/suzuki-showroom-287.ba043f95.webp"
+   ]
+  ]
+ },
+ "photos/team-conference.jpg": {
+  "source": "75275525027efa6e4e4cb5f33bf2acbe9a819870|480,800,1200,1600|72|90",
+  "width": 525,
+  "height": 350,
+  "srcset": [
+   [
+    480,
+    "assets/photos/team-conference-480.1eba03f0.webp"
+   ],
+   [
+    525,
+    "assets/photos/team-conference-525.a3576db5.webp"
+   ]
+  ]
+ },
+ "photos/telecom-tower.jpg": {
+  "source": "f69f9fd31f5fe78c0195bd1666238f1e83fec7b6|480,800,1200,1600|72|90",
+  "width": 1600,
+  "height": 476,
+  "srcset": [
+   [
+    480,
+    "assets/photos/telecom-tower-480.86683de1.webp"
+   ],
+   [
+    800,
+    "assets/photos/telecom-tower-800.47cbd3d7.webp"
+   ],
+   [
+    1200,
+    "assets/photos/telecom-tower-1200.1ffa92d4.webp"
+   ],
+   [
+    1600,
+    "assets/photos/telecom-tower-1600.30be46e5.webp"
+   ]
+  ]
+ },
+ "photos/transit-mixer.jpg": {
+  "source": "767cb6d4ca238cece11d66e85035081059b34bb4|480,800,1200,1600|72|90",
+  "width": 1280,
+  "height": 853,
+  "srcset": [
+   [
+    480,
+    "assets/photos/transit-mixer-480.65815e83.webp"
+   ],
+   [
+    800,
+    "assets/photos/transit-mixer-800.91f974d1.webp"
+   ],
+   [
+    1200,
+    "assets/photos/transit-mixer-1200.e31cfd6f.webp"
+   ],
+   [
+    1280,
+    "assets/photos/transit-mixer-1280.68e46c95.webp"
+   ]
+  ]
+ },
+ "press/angelone.in.png": {
+  "source": "29c8c161d109b206994a9a77708dcfed90715f0f|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/angelone-in-96.59ec4319.webp"
+   ]
+  ]
+ },
+ "press/economictimes.indiatimes.com.png": {
+  "source": "6b3aea237831e26ce52e9341a5717b0b3a1281d4|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/economictimes-indiatimes-com-96.960e31ca.webp"
+   ]
+  ]
+ },
+ "press/hindi.economictimes.com.png": {
+  "source": "315a5a9f1e3a156c345119f45fcafb9cf729ccb0|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/hindi-economictimes-com-96.52a85bf8.webp"
+   ]
+  ]
+ },
+ "press/ipocentral.in.png": {
+  "source": "5cd68716a7accc93ae5bc8c9497ec00bcfed44ad|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/ipocentral-in-96.a7f10748.webp"
+   ]
+  ]
+ },
+ "press/konexionetwork.com.png": {
+  "source": "2009cb9a0961580941bebeba3dc63f64fafd9664|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/konexionetwork-com-96.6a436c4e.webp"
+   ]
+  ]
+ },
+ "press/livemint.com.png": {
+  "source": "edd2aa8f751c055917387d9a13b1f59e19c8a86a|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/livemint-com-96.74971221.webp"
+   ]
+  ]
+ },
+ "press/moneycontrol.com.png": {
+  "source": "55ac80519fdb3e4b4abcebfdcc00fee49015e174|96|88|90",
+  "width": 96,
+  "height": 96,
+  "srcset": [
+   [
+    96,
+    "assets/press/moneycontrol-com-96.7f52b0c8.webp"
+   ]
+  ]
+ },
+ "press/thehindubusinessline.com.png": {
+  "source": "4842195e21d14859aec5156a9412f9363e9c7f10|96|88|90",
+  "width": 57,
+  "height": 57,
+  "srcset": [
+   [
+    57,
+    "assets/press/thehindubusinessline-com-57.4ed65f3a.webp"
+   ]
+  ]
+ },
+ "team/alok-kumar.jpg": {
+  "source": "4a5730cc2067ec4b15f669cc75ff9ca781417f67|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/alok-kumar-104.7265d2c1.webp"
+   ],
+   [
+    240,
+    "assets/team/alok-kumar-240.3f611177.webp"
+   ]
+  ]
+ },
+ "team/ankit-katiyar.jpg": {
+  "source": "6aa036b8352bb0212d7557b737ec347879a24b7e|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/ankit-katiyar-104.8af33f90.webp"
+   ],
+   [
+    240,
+    "assets/team/ankit-katiyar-240.63ef3adc.webp"
+   ]
+  ]
+ },
+ "team/arun-kumar.jpg": {
+  "source": "025a3ed6c8a672e18569d5460792d92009fbc193|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/arun-kumar-104.20f26dc2.webp"
+   ],
+   [
+    240,
+    "assets/team/arun-kumar-240.b9632a78.webp"
+   ]
+  ]
+ },
+ "team/ashish-gupta.jpg": {
+  "source": "4da880eb464c08d787c7887f34777599c172c055|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/ashish-gupta-104.0c538670.webp"
+   ],
+   [
+    240,
+    "assets/team/ashish-gupta-240.b03024a2.webp"
+   ]
+  ]
+ },
+ "team/chirag-manni.jpg": {
+  "source": "43b3653d45f610e1ab584e54371ecd0c8acb38b6|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/chirag-manni-104.3eb457d7.webp"
+   ],
+   [
+    240,
+    "assets/team/chirag-manni-240.90c077d7.webp"
+   ]
+  ]
+ },
+ "team/gaurav-bali.jpg": {
+  "source": "b548bc55b52483838f6951b029391e98171fda3c|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/gaurav-bali-104.04aad183.webp"
+   ],
+   [
+    240,
+    "assets/team/gaurav-bali-240.bb9a0f05.webp"
+   ]
+  ]
+ },
+ "team/gopal-krishan.jpg": {
+  "source": "f55abaca23a2dc0d7e141b63b9dee39f5d2d8a10|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/gopal-krishan-104.22367f16.webp"
+   ],
+   [
+    240,
+    "assets/team/gopal-krishan-240.62a15127.webp"
+   ]
+  ]
+ },
+ "team/mohan-sharma.jpg": {
+  "source": "a69285c42df76f8759ba0c77391b097333a3dc9b|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/mohan-sharma-104.be16a1dc.webp"
+   ],
+   [
+    240,
+    "assets/team/mohan-sharma-240.7cfc71cf.webp"
+   ]
+  ]
+ },
+ "team/navin-katiyar-portrait.jpg": {
+  "source": "409e868f08658d403f469b473f002612099e23e7|104,320,640|76|90",
+  "width": 800,
+  "height": 1000,
+  "srcset": [
+   [
+    104,
+    "assets/team/navin-katiyar-portrait-104.6b9b4dc5.webp"
+   ],
+   [
+    320,
+    "assets/team/navin-katiyar-portrait-320.d20bf25e.webp"
+   ],
+   [
+    640,
+    "assets/team/navin-katiyar-portrait-640.95548a05.webp"
+   ]
+  ]
+ },
+ "team/navin-katiyar.jpg": {
+  "source": "a3c24c44750a7772f264e3a50cbb2b69459617f9|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/navin-katiyar-104.c5305a67.webp"
+   ],
+   [
+    240,
+    "assets/team/navin-katiyar-240.839d216a.webp"
+   ]
+  ]
+ },
+ "team/neeraj-kamboj.jpg": {
+  "source": "df4b2d599365858f1a0b05e7c918c35a178f5a7c|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/neeraj-kamboj-104.673d933e.webp"
+   ],
+   [
+    240,
+    "assets/team/neeraj-kamboj-240.0e713eb6.webp"
+   ]
+  ]
+ },
+ "team/pallvi-sharma.jpg": {
+  "source": "b597e93b7d6f83eef72cb1e27944ae64be2b54ec|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/pallvi-sharma-104.f03edb5f.webp"
+   ],
+   [
+    240,
+    "assets/team/pallvi-sharma-240.e7e2d0b4.webp"
+   ]
+  ]
+ },
+ "team/parash-ram.jpg": {
+  "source": "09ce0deca80b9164dcb9b50d0547526cbab8aca8|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/parash-ram-104.ad3fd049.webp"
+   ],
+   [
+    240,
+    "assets/team/parash-ram-240.d630811d.webp"
+   ]
+  ]
+ },
+ "team/praveen-katiyar-portrait.jpg": {
+  "source": "f081ea7f652c35c29449279e9cb85fe0dc3a8c47|104,320,640|76|90",
+  "width": 800,
+  "height": 1000,
+  "srcset": [
+   [
+    104,
+    "assets/team/praveen-katiyar-portrait-104.89237f9e.webp"
+   ],
+   [
+    320,
+    "assets/team/praveen-katiyar-portrait-320.7fa6dbeb.webp"
+   ],
+   [
+    640,
+    "assets/team/praveen-katiyar-portrait-640.6844b6af.webp"
+   ]
+  ]
+ },
+ "team/praveen-katiyar.jpg": {
+  "source": "115d22a298a6d9ee4a3c2cd2bf884dfdb3d7bdc1|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/praveen-katiyar-104.9a22381d.webp"
+   ],
+   [
+    240,
+    "assets/team/praveen-katiyar-240.0af5bc07.webp"
+   ]
+  ]
+ },
+ "team/rahul-jain.jpg": {
+  "source": "3d4e77856d1ba4c6d65a64f9b2978629931c0b62|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/rahul-jain-104.96b346ee.webp"
+   ],
+   [
+    240,
+    "assets/team/rahul-jain-240.bb78220c.webp"
+   ]
+  ]
+ },
+ "team/rahul-kumar.jpg": {
+  "source": "a0fe34299ae4ac1824585b62acaa61a9691dd283|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/rahul-kumar-104.ef3c27f8.webp"
+   ],
+   [
+    240,
+    "assets/team/rahul-kumar-240.34ec069c.webp"
+   ]
+  ]
+ },
+ "team/ravinder-singh.jpg": {
+  "source": "556b290b011b9eefa39c18010fb050b2df7b693b|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/ravinder-singh-104.68a22ada.webp"
+   ],
+   [
+    240,
+    "assets/team/ravinder-singh-240.6af707f5.webp"
+   ]
+  ]
+ },
+ "team/sarika-katiyar.jpg": {
+  "source": "2309a9b3a24de5f9af4c4b15480ef6f864208adc|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/sarika-katiyar-104.f59fb470.webp"
+   ],
+   [
+    240,
+    "assets/team/sarika-katiyar-240.5d9f4821.webp"
+   ]
+  ]
+ },
+ "team/satvinder-meel.jpg": {
+  "source": "6dc673e2a5e2554aa82b3e33da91db7d45663a96|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/satvinder-meel-104.dc70434c.webp"
+   ],
+   [
+    240,
+    "assets/team/satvinder-meel-240.6f5b0ae2.webp"
+   ]
+  ]
+ },
+ "team/shammi-chawla.jpg": {
+  "source": "d4c055c9ec1714b0ca3d0f8290ed6fdec00d3d80|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/shammi-chawla-104.813cb79d.webp"
+   ],
+   [
+    240,
+    "assets/team/shammi-chawla-240.093b13a6.webp"
+   ]
+  ]
+ },
+ "team/sumit-bajaj-portrait.jpg": {
+  "source": "3aec9c8bbf1a75f5f2c2072cbc20d7efc5604203|104,320,640|76|90",
+  "width": 413,
+  "height": 516,
+  "srcset": [
+   [
+    104,
+    "assets/team/sumit-bajaj-portrait-104.b4519146.webp"
+   ],
+   [
+    320,
+    "assets/team/sumit-bajaj-portrait-320.597af56d.webp"
+   ],
+   [
+    413,
+    "assets/team/sumit-bajaj-portrait-413.d640c0d1.webp"
+   ]
+  ]
+ },
+ "team/sumit-bajaj.jpg": {
+  "source": "60c207e1455f6b56c5e3c850daab24bf72637cdb|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/sumit-bajaj-104.b5b0bd57.webp"
+   ],
+   [
+    240,
+    "assets/team/sumit-bajaj-240.a70fdcd7.webp"
+   ]
+  ]
+ },
+ "team/sumit-bhawsar.jpg": {
+  "source": "91d67096abb2fff4beaa9051fcf988148832756c|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/sumit-bhawsar-104.21255245.webp"
+   ],
+   [
+    240,
+    "assets/team/sumit-bhawsar-240.a29034cd.webp"
+   ]
+  ]
+ },
+ "team/sumit-kumar.jpg": {
+  "source": "e940860a9359b5a8da118207d0a1eea445a623aa|104,320,640|76|90",
+  "width": 240,
+  "height": 240,
+  "srcset": [
+   [
+    104,
+    "assets/team/sumit-kumar-104.5d02703c.webp"
+   ],
+   [
+    240,
+    "assets/team/sumit-kumar-240.69ae75f3.webp"
+   ]
+  ]
+ },
+ "video/hero-desktop.mp4": {
+  "src": "assets/video/hero-desktop.8104894a.mp4",
+  "bytes": 655131
+ },
+ "video/hero-mobile.mp4": {
+  "src": "assets/video/hero-mobile.75d78b47.mp4",
+  "bytes": 296368
+ },
+ "video/hero-poster.png": {
+  "source": "d32ade2d978ff0d0f628a2dcba93ee92b67aefbb|832|60|90",
+  "width": 832,
+  "height": 464,
+  "srcset": [
+   [
+    832,
+    "assets/video/hero-poster-832.cd68ed4e.webp"
+   ]
+  ]
+ }
+}
